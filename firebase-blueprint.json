@@ -1,0 +1,42 @@
+{
+  "entities": {
+    "VideoProject": {
+      "title": "Video Project",
+      "description": "A completed video project.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "userIntent": {
+          "type": "string"
+        },
+        "optimizedPrompt": {
+          "type": "string"
+        },
+        "videoUri": {
+          "type": "string"
+        },
+        "reviewFeedback": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "uid",
+        "createdAt",
+        "videoUri"
+      ]
+    }
+  },
+  "firestore": {
+    "projects/{projectId}": {
+      "schema": {
+        "$ref": "#/entities/VideoProject"
+      },
+      "description": "Stores user video generation projects."
+    }
+  }
+}

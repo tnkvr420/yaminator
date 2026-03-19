@@ -1,0 +1,5 @@
+{
+  "name": "Veo Animator",
+  "description": "Animate images into videos using Veo 3 and Gemini prompt optimization.",
+  "requestFramePermissions": []
+}
